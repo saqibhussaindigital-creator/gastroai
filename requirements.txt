@@ -1,0 +1,14 @@
+torch==2.16.0+cpu
+torchvision==0.29.2+cpu
+scikit-learn==1.10.0
+numpy==2.5.5
+pillow==13.0.0
+matplotlib==3.11.2
+pandas==3.1.2
+seaborn
+jupyter
+nbformat
+ipykernel
+python-docx
+reportlab
+streamlit

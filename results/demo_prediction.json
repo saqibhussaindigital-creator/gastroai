@@ -1,0 +1,29 @@
+{
+  "model": "efficientnet_b0",
+  "predicted_class": "normal_z_line",
+  "confidence": 0.8335096836090088,
+  "top3": [
+    [
+      "normal_z_line",
+      0.8335096836090088
+    ],
+    [
+      "normal_pylorus",
+      0.08606830984354019
+    ],
+    [
+      "esophagitis",
+      0.07497064769268036
+    ]
+  ],
+  "all_probabilities": {
+    "dyed_lifted_polyps": 0.0001698655978543684,
+    "dyed_resection_margins": 0.00029293319676071405,
+    "esophagitis": 0.07497064769268036,
+    "normal_cecum": 3.7687423173338175e-05,
+    "normal_pylorus": 0.08606830984354019,
+    "normal_z_line": 0.8335096836090088,
+    "polyps": 0.001834807451814413,
+    "ulcerative_colitis": 0.00311599881388247
+  }
+}
